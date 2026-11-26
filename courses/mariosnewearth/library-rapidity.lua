@@ -1,6 +1,6 @@
 return {
     name = "Library Rapidity",
-    level = LEVEL_VANISH,
+    level = LEVEL_VCUTM,
     area = 1,
     checkpoints = {
         {x = 252, y = 1288, z = 1197},
